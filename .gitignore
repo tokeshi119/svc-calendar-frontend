@@ -1,1 +1,67 @@
+# ======================
+# claude code
+# ======================
 .claude/
+
+# ======================
+# Dependencies
+# ======================
+node_modules/
+.pnp/
+.pnp.js
+
+# ======================
+# Build output
+# ======================
+dist/
+build/
+.vite/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Logs
+# ======================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# IntelliJ / WebStorm
+.idea/
+
+# ======================
+# TypeScript
+# ======================
+*.tsbuildinfo
+
+# ======================
+# ESLint
+# ======================
+.eslintcache
+
+# ======================
+# Coverage / Test
+# ======================
+coverage/
+
+# ======================
+# Misc
+# ======================
+*.local
